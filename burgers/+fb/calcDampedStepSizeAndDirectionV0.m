@@ -1,4 +1,5 @@
-
+% based on chebfuns implementation https://github.com/chebfun/chebfun/blob/master/%40chebop/dampingErrorBased.m
+% and (/explained in) Ásgeir Birkisson's thesis (https://dx.doi.org/10.5287/ora-rv2qmjkyq) Algorithm 4
 function [tau, dOut, dBar] = calcDampedStepSizeAndDirectionV0(myU, d, N_d_lin, f, fPrime, dom, newtonIter, tauOld, dOld, dBarOld)
     tau = tauOld;
     epsilon = 1e-6;
